@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-content-studio"
+version = "0.1.0"
+description = "Generate marketing content with an LLM and score it with a measurable SEO/readability analyzer; rank A/B variants."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Arturio Amorim Sobrinho" }]
+keywords = ["marketing", "content-generation", "seo", "copywriting", "llm", "ai"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

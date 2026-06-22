@@ -1,0 +1,9 @@
+# The SEO analyzer + readability scoring are pure-Python (no deps, no key).
+# Only content generation needs an LLM.
+
+# --- content generation (optional; key in .env) ---
+anthropic>=0.39          # default provider
+openai>=1.40             # optional alternative
+
+python-dotenv>=1.0
+pytest>=8.0
